@@ -1,0 +1,26 @@
+{
+  "name": "helpdesk-ti",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Helpdesk TI : billets de soutien, délais de service (SLA), rôles employé, agent et superviseur.",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w @helpdesk/api",
+    "dev:web": "npm run dev -w @helpdesk/web",
+    "build": "npm run build -w @helpdesk/api && npm run build -w @helpdesk/web",
+    "build:demo": "npm run build:demo -w @helpdesk/web",
+    "test": "vitest run",
+    "typecheck": "tsc -p packages/core && tsc -p apps/api --noEmit && tsc -p apps/web --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
