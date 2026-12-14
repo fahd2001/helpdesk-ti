@@ -119,5 +119,3 @@ docker run -p 4000:4000 -e JWT_SECRET=$(openssl rand -hex 32) -v helpdesk-data:/
 
 Fahd Mammou, [portfolio](https://fahd2001.github.io) · [LinkedIn](https://www.linkedin.com/in/fahdmammou)
 
-Développé avec l'assistance de l'IA (Claude, d'Anthropic). Le [guide technique](docs/GUIDE.md) explique chaque choix
-de conception.
